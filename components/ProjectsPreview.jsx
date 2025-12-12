@@ -11,7 +11,7 @@ const projects = [
     categories: ["Web Development", "UI/UX Design"],
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Stripe API"],
     image: "/time-coffee.png",
-    liveUrl: "https://cafe-demo.com",
+    liveUrl: "https://time-coffee-delta.vercel.app/",
     githubUrl: "https://github.com/biruktie/cafe-website",
     results: ["Increased online orders by 60%", "Reduced wait times by 40%"],
   },
